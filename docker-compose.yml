@@ -1,0 +1,19 @@
+
+version: '3.8'
+services:
+  usuarios:
+    build: ../microservicios/usuarios
+    ports:
+      - "3001:3001"
+  eventos:
+    build: ../microservicios/eventos
+    ports:
+      - "3002:3002"
+  reservas:
+    build: ../microservicios/reservas
+    ports:
+      - "3030:3030"
+  metricas:
+    build: ../microservicios/metricas
+    ports:
+      - "3004:3004"
